@@ -32,7 +32,7 @@ npm run basic-usage
 
 ## Python
 
-Uses [`gunspec`](https://pypi.org/project/gunspec/) 0.9.0. Python 3.9 or newer.
+Uses [`gunspec`](https://pypi.org/project/gunspec/) 0.10.0. Python 3.9 or newer.
 
 ```bash
 cd python

@@ -1,1 +1,1 @@
-gunspec>=0.9.0
+gunspec>=0.10.0
